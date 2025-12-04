@@ -1,0 +1,139 @@
+/* 전체 레이아웃 */
+body {
+    max-width: 440px;
+    margin: 0 auto;
+    display: flex;
+    flex-flow: column;
+    gap: 40px;
+}
+
+header {
+}
+
+.title_menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title_menu h1 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.title_menu a img {
+}
+
+/* 날짜 + 요일 */
+.date_daily {
+    display: flex;
+    justify-content: space-between;
+    border-bottom:0.3px solid #1C1B1F;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.date_daily .date {
+}
+
+.daily {
+    display: flex;
+    gap: 10px;
+}
+
+.daily a {
+}
+
+.daily a span {
+}
+/* input 숨기기 */
+.daily input[type="radio"] {
+    display: none;
+}
+
+/* 라벨 기본 스타일 */
+.daily label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 4px 6px;
+}
+
+/* 선택됐을 때 동그란 배경 표시 */
+.daily input[type="radio"]:checked + label {
+    background-color: #BDD7D2 ;
+}
+
+/* Today(3) */
+.total {
+    margin-bottom: 20px;
+}
+.add_list {
+    padding: 7px;
+    border-bottom:0.3px solid #1C1B1F;
+    display: flex;
+    justify-content: space-between;
+}
+.add_list img {
+    width: 15px;
+    height: 15px;;
+}
+
+/* 리스트 전체 */
+.lists {
+    display: flex;
+    flex-flow: column;
+}
+
+/* 개별 리스트 */
+.list {
+    display: flex;
+    align-items: center;
+    border-bottom:0.3px solid #1C1B1F;
+    padding: 5px;
+}
+
+/* 체크박스 숨기기 */
+.list input[type="checkbox"] {
+    display: none;
+}
+
+/* 체크 이미지(label) */
+.chk-img {
+    margin-right: 5px;
+    width:18px ;
+    height:18px ;
+    background-image: url(/images/circle.png);
+    display: inline-block;
+}
+
+/* 체크됐을 때 이미지 변경 */
+.list input[type="checkbox"]:checked + .chk-img {
+    background-image: url(/images/check.png) ;
+}
+/* 체크 상태일 때 텍스트에 줄 긋기 */
+input[type="checkbox"]:checked + .chk-img + .text {
+    text-decoration: line-through;
+    color: #aaa; /* 회색 처리 (선택) */
+}
+
+/* 텍스트 */
+.list .text {
+}
+
+/* 오른쪽 시간 */
+.list .time {
+    background-color: #ADADAE;
+    border-radius: 6px;
+    padding: 5px 7px;
+    margin-left: auto;
+}
+
+/* 마지막 항목(+) 버튼 스타일 */
+.list .time_em a {
+    
+}
+
+

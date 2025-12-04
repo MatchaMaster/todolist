@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-Do-List</title>
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <script src="./scripts/index.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="title_menu">
+            <h1>To Do List</h1>
+            <a href="#"><img src="./images/menu.png" alt=""></a>
+        </div>
+    </header>
+    <main>
+        <div class="date_daily">
+            <p class="date">2025 04 DEC</p>
+            <div class="daily">
+                <input type="radio" name="day" id="day-s">
+                <label for="day-s">S</label>
+            
+                <input type="radio" name="day" id="day-m">
+                <label for="day-m">M</label>
+            
+                <input type="radio" name="day" id="day-t">
+                <label for="day-t">T</label>
+            
+                <input type="radio" name="day" id="day-w">
+                <label for="day-w">W</label>
+            
+                <input type="radio" name="day" id="day-th">
+                <label for="day-th">T</label>
+            
+                <input type="radio" name="day" id="day-f">
+                <label for="day-f">F</label>
+            
+                <input type="radio" name="day" id="day-sa">
+                <label for="day-sa">S</label>
+            </div>
+            
+        </div>
+        <div class="total">Today(3)</div>
+        <div class="add_list">
+            <input type="text" id="todoInput" placeholder="할 일을 입력하세요">
+            <button id="addBtn"><img src="./images/Plus.png" alt=""></button>
+        </div>
+        <div class="lists">
+            <div class="list">
+                <input type="checkbox" id="todo1">
+                <label for="todo1" class="chk-img"></label>
+                <span class="text">Take out the trash</span>
+                <span class="time">8:30</span>
+            </div>
+            <div class="list">
+                <input type="checkbox" id="todo2">
+                <label for="todo2" class="chk-img"></label>
+                <span class="text">Do homework</span>
+                <span class="time">8:30</span>
+            </div>
+            <div class="list">
+                <input type="checkbox" id="todo3">
+                <label for="todo3" class="chk-img"></label>
+                <span class="text">Get some groceries</span>
+                <span class="time">8:30</span>
+            </div>
+            <div class="list">
+                <input type="checkbox" id="todo4">
+                <label for="todo4" class="chk-img"></label>
+                <span class="text">Cleaning</span>
+                <span class="time">+</span>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
